@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Development Consulting - KoyeTech</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-container">
+        <div class="logo">
+          <a href="index.html" class="brand">
+            <img src="images/KoyetechLogo.png" alt="KoyeTech" class="site-logo-img">
+          </a>
+        </div>
+        <button class="nav-toggle" id="navToggle" onclick="toggleNav()">☰</button>
+        <nav id="navMenu">
+          <a href="index.html">Home</a>
+          <a href="company.html">Company</a>
+          <div class="dropdown">
+            <a href="business-solutions.html">Business Solutions ▾</a>
+            <div class="dropdown-menu">
+              <a href="product-management.html" class="dropdown-item">Product Management Consulting</a>
+              <a href="product-development.html" class="dropdown-item">Product Development Consulting</a>
+              <a href="aiml-solutions.html" class="dropdown-item">AI/ML Solutions</a>
+              <a href="healthcare-interoperability.html" class="dropdown-item">Healthcare Interoperability</a>
+              <a href="data-analytics.html" class="dropdown-item">Data Analytics</a>
+            </div>
+          </div>
+          <a href="accelerators.html">Accelerators</a>
+          <div class="dropdown">
+            <a href="talent-solution.html">Talent Solution ▾</a>
+            <div class="dropdown-menu">
+              <a href="talent-solution.html#staff-augmentation" class="dropdown-item">Contract Staff Augmentation</a>
+              <a href="firm-hire-services.html" class="dropdown-item">Firm Hire Services</a>
+              <a href="contract-to-hire.html" class="dropdown-item">Contract to Hire</a>
+            </div>
+          </div>
+          <a href="career.html">Career</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container text-center">
+        <div style="max-width: 960px; margin: 0 auto;">
+          <h1 class="animate-fade-in">Engineering Tomorrow's <span class="text-gradient">Market Leaders</span></h1>
+          <p style="font-size: 20px; color: #475569; margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.8;"
+            class="animate-fade-in-up">
+            Transform breakthrough concepts into scalable, market-dominating products. Our full-stack development
+            expertise accelerates your journey from vision to victory, delivering solutions that don't just meet
+            expectations – they redefine entire industries.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section>
+      <div class="container">
+        <div class="text-center mb-12">
+          <h2>Comprehensive Development Excellence</h2>
+          <p style="color: #475569; max-width: 700px; margin-left: auto; margin-right: auto; font-size: 18px;">
+            Every line of code, every architecture decision, every user interaction – engineered to create products that
+            lead markets and define categories.
+          </p>
+        </div>
+
+        <!-- Core Development Services -->
+        <div class="grid grid-2" style="margin-bottom: 4rem;">
+          <div class="card" style="padding: 2.5rem; border: 2px solid #f1f5f9; transition: all 0.3s ease;"
+            onmouseover="this.style.borderColor='#0ea5e9'; this.style.transform='translateY(-8px)'"
+            onmouseout="this.style.borderColor='#f1f5f9'; this.style.transform='translateY(0)'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <div
+                style="width: 60px; height: 60px; background: linear-gradient(135deg, #0ea5e9, #38bdf8); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px;">
+                🏗️</div>
+              <h3 style="margin: 0; font-size: 22px;">Strategic Architecture</h3>
+            </div>
+            <p style="color: #475569; line-height: 1.7; font-size: 16px; margin-bottom: 1rem;">Future-proof system
+              architecture that scales seamlessly from startup to enterprise. Our technology stack decisions ensure your
+              product evolves with market demands.</p>
+            <div style="background: #f8fafc; padding: 1rem; border-radius: 8px; border-left: 4px solid #0ea5e9;">
+              <span style="font-size: 14px; color: #0ea5e9; font-weight: 600;">✓ Microservices Architecture ✓
+                Cloud-Native Design ✓ Scalability Planning</span>
+            </div>
+          </div>
+
+          <div class="card" style="padding: 2.5rem; border: 2px solid #f1f5f9; transition: all 0.3s ease;"
+            onmouseover="this.style.borderColor='#0ea5e9'; this.style.transform='translateY(-8px)'"
+            onmouseout="this.style.borderColor='#f1f5f9'; this.style.transform='translateY(0)'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+              <div
+                style="width: 60px; height: 60px; background: linear-gradient(135deg, #10b981, #34d399); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px;">
+                ⚡</div>
+              <h3 style="margin: 0; font-size: 22px;">Rapid MVP Development</h3>
+            </div>
+            <p style="color: #475569; line-height: 1.7; font-size: 16px; margin-bottom: 1rem;">Launch in weeks, not
+              months. Our streamlined MVP process validates core concepts quickly while building the foundation for
+              full-scale development.</p>
+            <div style="background: #ecfdf5; padding: 1rem; border-radius: 8px; border-left: 4px solid #10b981;">
+              <span style="font-size: 14px; color: #10b981; font-weight: 600;">✓ 4-8 Week Delivery ✓ User Feedback
+                Integration ✓ Iterative Enhancement</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Excellence -->
+        <div class="grid grid-3">
+          <div class="card" style="text-align: center; padding: 2rem;">
+            <div
+              style="width: 80px; height: 80px; background: linear-gradient(135deg, #8b5cf6, #a78bfa); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem; box-shadow: 0 10px 25px rgba(139, 92, 246, 0.2);">
+              💻</div>
+            <h4 style="font-size: 20px; margin-bottom: 1rem;">Full-Stack Mastery</h4>
+            <p style="color: #475569; line-height: 1.6;">Frontend brilliance meets backend robustness. Web, mobile,
+              cloud – we speak every technology language fluently.</p>
+          </div>
+
+          <div class="card" style="text-align: center; padding: 2rem;">
+            <div
+              style="width: 80px; height: 80px; background: linear-gradient(135deg, #f59e0b, #fbbf24); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem; box-shadow: 0 10px 25px rgba(245, 158, 11, 0.2);">
+              🧪</div>
+            <h4 style="font-size: 20px; margin-bottom: 1rem;">Quality Assurance</h4>
+            <p style="color: #475569; line-height: 1.6;">Bulletproof testing protocols ensure your product performs
+              flawlessly under any condition. Zero compromise on reliability.</p>
+          </div>
+
+          <div class="card" style="text-align: center; padding: 2rem;">
+            <div
+              style="width: 80px; height: 80px; background: linear-gradient(135deg, #ef4444, #f87171); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem; box-shadow: 0 10px 25px rgba(239, 68, 68, 0.2);">
+              🚀</div>
+            <h4 style="font-size: 20px; margin-bottom: 1rem;">DevOps Excellence</h4>
+            <p style="color: #475569; line-height: 1.6;">Automated pipelines and seamless deployments. Your product
+              launches faster and scales infinitely with zero downtime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section style="border-top: 1px solid #f1f5f9;">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Our Process</h2>
+        <p style="text-align: center; color: #475569; margin-bottom: 3rem;">We follow a comprehensive lifecycle to
+          transform your vision into a robust digital product.</p>
+
+
+        <div class="process-flow-container">
+          <div class="process-flow-line"></div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">01</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Discovery & Planning</h4>
+              <p class="process-flow-description">Define goals, success metrics, and product roadmap aligned with your
+                business objectives.</p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">02</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Design & Prototyping</h4>
+              <p class="process-flow-description">Create UI/UX mockups and interactive prototypes for user validation.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">03</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Agile Development</h4>
+              <p class="process-flow-description">Build features incrementally using sprints and iterative feedback from
+                stakeholders.</p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">04</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Testing & Debugging</h4>
+              <p class="process-flow-description">Ensure functionality, security and scalability of your product before
+                launch.</p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">05</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Launch & Growth</h4>
+              <p class="process-flow-description">Deploy with confidence and scale with ongoing support and
+                enhancements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div
+            style="background: white; padding: 0.75rem 1rem; border-radius: 0.75rem; display: inline-block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); margin-bottom: 1.5rem;">
+            <a href="index.html" class="brand">
+              <img src="images/KoyetechLogo.png" alt="KoyeTech" class="site-logo-img"
+                style="width: 200px; height: 45px;">
+            </a>
+          </div>
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1rem;">About KoyeTech</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: var(--color-slate-400); margin-bottom: 1.5rem;">
+            Building high-impact teams and exceptional solutions for businesses worldwide.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1.5rem; position: relative; display: inline-block;">
+            Business Solutions
+            <span
+              style="position: absolute; left: 0; bottom: -10px; width: 40px; height: 2px; background: #0ea5e9;"></span>
+          </h3>
+          <ul style="list-style: none; margin-top: 1.5rem;">
+            <li style="margin-bottom: 0.75rem;"><a href="product-management.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Product Management</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="product-development.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Product Development</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="aiml-solutions.html"
+                style="color: var(--color-slate-400); font-size: 14px;">AI/ML Solutions</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1.5rem; position: relative; display: inline-block;">
+            Talent Solutions
+            <span
+              style="position: absolute; left: 0; bottom: -10px; width: 40px; height: 2px; background: #0ea5e9;"></span>
+          </h3>
+          <ul style="list-style: none; margin-top: 1.5rem;">
+            <li style="margin-bottom: 0.75rem;"><a href="talent-solution.html#staff-augmentation"
+                style="color: var(--color-slate-400); font-size: 14px;">Staff Augmentation</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="firm-hire-services.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Firm Hire Services</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="contract-to-hire.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Contract to Hire</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1.5rem; position: relative; display: inline-block;">
+            Quick Links
+            <span
+              style="position: absolute; left: 0; bottom: -10px; width: 40px; height: 2px; background: #0ea5e9;"></span>
+          </h3>
+          <ul style="list-style: none; margin-top: 1.5rem;">
+            <li style="margin-bottom: 0.75rem;"><a href="index.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Home</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="career.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Careers</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="contact.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        &copy; 2025 KoyeTech. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      const navMenu = document.getElementById('navMenu');
+      navMenu.classList.toggle('active');
+    }
+
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('navMenu').classList.remove('active');
+      });
+    });
+  </script>
+</body>
+
+</html>

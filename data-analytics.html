@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Analytics - KoyeTech</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-container">
+        <div class="logo">
+          <a href="index.html" class="brand">
+            <img src="images/KoyetechLogo.png" alt="KoyeTech" class="site-logo-img">
+          </a>
+        </div>
+        <button class="nav-toggle" id="navToggle" onclick="toggleNav()">☰</button>
+        <nav id="navMenu">
+          <a href="index.html">Home</a>
+          <a href="company.html">Company</a>
+          <div class="dropdown">
+            <a href="business-solutions.html">Business Solutions ▾</a>
+            <div class="dropdown-menu">
+              <a href="product-management.html" class="dropdown-item">Product Management Consulting</a>
+              <a href="product-development.html" class="dropdown-item">Product Development Consulting</a>
+              <a href="aiml-solutions.html" class="dropdown-item">AI/ML Solutions</a>
+              <a href="healthcare-interoperability.html" class="dropdown-item">Healthcare Interoperability</a>
+              <a href="data-analytics.html" class="dropdown-item">Data Analytics</a>
+            </div>
+          </div>
+          <a href="accelerators.html">Accelerators</a>
+          <div class="dropdown">
+            <a href="talent-solution.html">Talent Solution ▾</a>
+            <div class="dropdown-menu">
+              <a href="talent-solution.html#staff-augmentation" class="dropdown-item">Contract Staff Augmentation</a>
+              <a href="firm-hire-services.html" class="dropdown-item">Firm Hire Services</a>
+              <a href="contract-to-hire.html" class="dropdown-item">Contract to Hire</a>
+            </div>
+          </div>
+          <a href="career.html">Career</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container text-center">
+        <div style="max-width: 960px; margin: 0 auto;">
+          <h1 class="animate-fade-in">Turn Data Into Your <span class="text-gradient">Strategic Superpower</span></h1>
+          <p style="font-size: 20px; color: #475569; margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.8;"
+            class="animate-fade-in-up">
+            Transform overwhelming data streams into crystal-clear insights that drive decisive action. Our analytics
+            solutions don't just show you what happened – they reveal what's possible and guide you toward exponential
+            growth.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Analytics Solutions -->
+    <section>
+      <div class="container">
+        <div class="text-center mb-12">
+          <h2>Data Analytics That Drives Results</h2>
+          <p style="color: #475569; max-width: 700px; margin-left: auto; margin-right: auto; font-size: 18px;">
+            From raw data chaos to strategic clarity – we build analytics ecosystems that transform information into
+            competitive intelligence.
+          </p>
+        </div>
+
+        <!-- Core Analytics Capabilities -->
+        <div class="grid grid-2" style="margin-bottom: 4rem;">
+          <div class="card"
+            style="padding: 3rem; background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(167, 139, 250, 0.05)); border: 2px solid rgba(139, 92, 246, 0.1); transition: all 0.4s ease;"
+            onmouseover="this.style.borderColor='#8b5cf6'; this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 50px rgba(139, 92, 246, 0.15)'"
+            onmouseout="this.style.borderColor='rgba(139, 92, 246, 0.1)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 3px rgba(0, 0, 0, 0.05)'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+              <div
+                style="width: 70px; height: 70px; background: linear-gradient(135deg, #8b5cf6, #a78bfa); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 28px; box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);">
+                📊</div>
+              <div>
+                <h3 style="margin: 0 0 0.5rem 0; font-size: 24px;">Intelligent Dashboards</h3>
+                <span style="color: #8b5cf6; font-weight: 600; font-size: 14px;">ACTIONABLE INSIGHTS</span>
+              </div>
+            </div>
+            <p style="color: #475569; line-height: 1.7; font-size: 16px; margin-bottom: 1.5rem;">Interactive, real-time
+              dashboards that cut through data noise to surface the metrics that matter. Our visualization solutions
+              transform complex datasets into clear, actionable business intelligence.</p>
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+              <span
+                style="background: #ede9fe; color: #6b46c1; padding: 0.5rem 1rem; border-radius: 20px; font-size: 12px; font-weight: 600;">Real-time
+                Updates</span>
+              <span
+                style="background: #ede9fe; color: #6b46c1; padding: 0.5rem 1rem; border-radius: 20px; font-size: 12px; font-weight: 600;">Custom
+                KPIs</span>
+              <span
+                style="background: #ede9fe; color: #6b46c1; padding: 0.5rem 1rem; border-radius: 20px; font-size: 12px; font-weight: 600;">Mobile
+                Access</span>
+            </div>
+          </div>
+
+          <div class="card"
+            style="padding: 3rem; background: linear-gradient(135deg, rgba(245, 158, 11, 0.05), rgba(251, 191, 36, 0.05)); border: 2px solid rgba(245, 158, 11, 0.1); transition: all 0.4s ease;"
+            onmouseover="this.style.borderColor='#f59e0b'; this.style.transform='translateY(-8px)'; this.style.boxShadow='0 20px 50px rgba(245, 158, 11, 0.15)'"
+            onmouseout="this.style.borderColor='rgba(245, 158, 11, 0.1)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 3px rgba(0, 0, 0, 0.05)'">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+              <div
+                style="width: 70px; height: 70px; background: linear-gradient(135deg, #f59e0b, #fbbf24); border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 28px; box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);">
+                🔮</div>
+              <div>
+                <h3 style="margin: 0 0 0.5rem 0; font-size: 24px;">Predictive Analytics</h3>
+                <span style="color: #f59e0b; font-weight: 600; font-size: 14px;">FUTURE FOCUSED</span>
+              </div>
+            </div>
+            <p style="color: #475569; line-height: 1.7; font-size: 16px; margin-bottom: 1.5rem;">Anticipate market
+              trends, customer behaviors, and operational challenges before they impact your business. Our predictive
+              models turn historical data into strategic foresight.</p>
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+              <span
+                style="background: #fef3c7; color: #92400e; padding: 0.5rem 1rem; border-radius: 20px; font-size: 12px; font-weight: 600;">Trend
+                Forecasting</span>
+              <span
+                style="background: #fef3c7; color: #92400e; padding: 0.5rem 1rem; border-radius: 20px; font-size: 12px; font-weight: 600;">Risk
+                Analysis</span>
+              <span
+                style="background: #fef3c7; color: #92400e; padding: 0.5rem 1rem; border-radius: 20px; font-size: 12px; font-weight: 600;">Scenario
+                Modeling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Analytics Value Propositions -->
+        <div class="grid grid-3">
+          <div class="card" style="text-align: center; padding: 2.5rem; transition: all 0.3s ease;"
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 35px rgba(16, 185, 129, 0.15)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 3px rgba(0, 0, 0, 0.05)'">
+            <div
+              style="width: 80px; height: 80px; background: linear-gradient(135deg, #10b981, #34d399); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem; box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);">
+              ⚡</div>
+            <h4 style="font-size: 20px; margin-bottom: 1rem;">Operational Excellence</h4>
+            <p style="color: #475569; line-height: 1.6;">Identify process bottlenecks, optimize resource allocation, and
+              streamline operations through data-driven insights that save time and reduce costs.</p>
+            <div style="margin-top: 1.5rem;">
+              <span
+                style="background: #d1fae5; color: #065f46; padding: 0.4rem 0.8rem; border-radius: 15px; font-size: 11px; font-weight: 600;">Efficiency
+                Gains</span>
+            </div>
+          </div>
+
+          <div class="card" style="text-align: center; padding: 2.5rem; transition: all 0.3s ease;"
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 35px rgba(14, 165, 233, 0.15)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 3px rgba(0, 0, 0, 0.05)'">
+            <div
+              style="width: 80px; height: 80px; background: linear-gradient(135deg, #0ea5e9, #38bdf8); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem; box-shadow: 0 10px 25px rgba(14, 165, 233, 0.2);">
+              💼</div>
+            <h4 style="font-size: 20px; margin-bottom: 1rem;">Strategic Decision Making</h4>
+            <p style="color: #475569; line-height: 1.6;">Replace gut feelings with data-driven strategies. Our analytics
+              provide the confidence and clarity needed for high-stakes business decisions.</p>
+            <div style="margin-top: 1.5rem;">
+              <span
+                style="background: #dbeafe; color: #1e40af; padding: 0.4rem 0.8rem; border-radius: 15px; font-size: 11px; font-weight: 600;">Data-Driven
+                Decisions</span>
+            </div>
+          </div>
+
+          <div class="card" style="text-align: center; padding: 2.5rem; transition: all 0.3s ease;"
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 35px rgba(239, 68, 68, 0.15)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 3px rgba(0, 0, 0, 0.05)'">
+            <div
+              style="width: 80px; height: 80px; background: linear-gradient(135deg, #ef4444, #f87171); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem; box-shadow: 0 10px 25px rgba(239, 68, 68, 0.2);">
+              🛡️</div>
+            <h4 style="font-size: 20px; margin-bottom: 1rem;">Compliance Confidence</h4>
+            <p style="color: #475569; line-height: 1.6;">Automated audit trails, transparent data lineage, and
+              comprehensive reporting that keeps you audit-ready and regulation-compliant.</p>
+            <div style="margin-top: 1.5rem;">
+              <span
+                style="background: #fee2e2; color: #991b1b; padding: 0.4rem 0.8rem; border-radius: 15px; font-size: 11px; font-weight: 600;">Audit
+                Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Deliver -->
+    <section style="border-top: 1px solid #f1f5f9;">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 2rem;">How We Deliver</h2>
+        <p style="text-align: center; color: #475569; margin-bottom: 3rem;">Unify data from multiple sources into a
+          single, accessible environment.</p>
+
+
+        <div class="process-flow-container">
+          <div class="process-flow-line"></div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">01</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Integration</h4>
+              <p class="process-flow-description">Unify data from multiple sources into a single, accessible
+                environment.</p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">02</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Cleansing</h4>
+              <p class="process-flow-description">Remove duplicates, errors, and inconsistencies for clean, reliable
+                data.</p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">03</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Analysis</h4>
+              <p class="process-flow-description">Apply statistical models, predictive tools, and visualizations to
+                uncover patterns.</p>
+            </div>
+          </div>
+
+          <div class="process-flow-item">
+            <div class="process-flow-number">04</div>
+            <div class="process-flow-content">
+              <h4 class="process-flow-title">Implementation</h4>
+              <p class="process-flow-description">Turn insights into strategies and measurable outcomes that drive
+                business growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <div
+            style="background: white; padding: 0.75rem 1rem; border-radius: 0.75rem; display: inline-block; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); margin-bottom: 1.5rem;">
+            <a href="index.html" class="brand">
+              <img src="images/KoyetechLogo.png" alt="KoyeTech" class="site-logo-img"
+                style="width: 200px; height: 45px;">
+            </a>
+          </div>
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1rem;">About KoyeTech</h3>
+          <p style="font-size: 14px; line-height: 1.6; color: var(--color-slate-400); margin-bottom: 1.5rem;">
+            Building high-impact teams and exceptional solutions for businesses worldwide.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1.5rem; position: relative; display: inline-block;">
+            Business Solutions
+            <span
+              style="position: absolute; left: 0; bottom: -10px; width: 40px; height: 2px; background: #0ea5e9;"></span>
+          </h3>
+          <ul style="list-style: none; margin-top: 1.5rem;">
+            <li style="margin-bottom: 0.75rem;"><a href="product-management.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Product Management</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="product-development.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Product Development</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="aiml-solutions.html"
+                style="color: var(--color-slate-400); font-size: 14px;">AI/ML Solutions</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1.5rem; position: relative; display: inline-block;">
+            Talent Solutions
+            <span
+              style="position: absolute; left: 0; bottom: -10px; width: 40px; height: 2px; background: #0ea5e9;"></span>
+          </h3>
+          <ul style="list-style: none; margin-top: 1.5rem;">
+            <li style="margin-bottom: 0.75rem;"><a href="talent-solution.html#staff-augmentation"
+                style="color: var(--color-slate-400); font-size: 14px;">Staff Augmentation</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="firm-hire-services.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Firm Hire Services</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="contract-to-hire.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Contract to Hire</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3 style="color: white; font-size: 18px; margin-bottom: 1.5rem; position: relative; display: inline-block;">
+            Quick Links
+            <span
+              style="position: absolute; left: 0; bottom: -10px; width: 40px; height: 2px; background: #0ea5e9;"></span>
+          </h3>
+          <ul style="list-style: none; margin-top: 1.5rem;">
+            <li style="margin-bottom: 0.75rem;"><a href="index.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Home</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="career.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Careers</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="contact.html"
+                style="color: var(--color-slate-400); font-size: 14px;">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        &copy; 2025 KoyeTech. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      const navMenu = document.getElementById('navMenu');
+      navMenu.classList.toggle('active');
+    }
+
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('navMenu').classList.remove('active');
+      });
+    });
+  </script>
+</body>
+
+</html>
